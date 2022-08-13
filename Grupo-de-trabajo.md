@@ -1,0 +1,1 @@
+El grupo no ha tenido mucho movimiento, salvo algunos miembros y otros que se han bajado de la realización de la tecnicatura.-
